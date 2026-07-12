@@ -1,0 +1,14 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Django (8001)",
+      "type": "shell",
+      "command": "./djangoenv/bin/python",
+      "args": ["manage.py", "runserver", "8001"],
+      "group": "build",
+      "isBackground": true,
+      "problemMatcher": []
+    }
+  ]
+}

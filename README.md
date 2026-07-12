@@ -13,3 +13,13 @@ An `onlinecourse` app has already been provided in this repo upon which you will
 For your reference, we have prepared the ER diagram design for the new assesement feature.
 
 ![Onlinecourse ER Diagram](https://github.com/ibm-developer-skills-network/final-cloud-app-with-database/blob/master/static/media/course_images/onlinecourse_app_er.png)
+
+**Local Run (Port 8001)**
+
+Use the project virtual environment and run Django on port `8001` to avoid conflicts with services using port `8000`.
+
+```bash
+./djangoenv/bin/python -m pip install -U -r requirements.txt
+./djangoenv/bin/python manage.py migrate
+./djangoenv/bin/python manage.py runserver 8001
+```
